@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pandas
+openpyxl
+python-dotenv
+google-genai
+PyJWT
+python-multipart
+sqlglot
+gunicorn
